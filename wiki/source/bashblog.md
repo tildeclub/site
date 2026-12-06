@@ -30,7 +30,7 @@ When you’re done, access the public URL for that folder (https://tilde.club/~u
 
 edit the `.config` file to change the name and url and other settings for your blog
 
-for more details: see [the bashblog repo](https://tildegit.org/club/bashblog)
+for more details: see [the bashblog repo](https://github.com/tildeclub/bashblog)
 
 if you have any improvements/bugfixes, feel free to open a PR!
 
