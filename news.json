@@ -1,5 +1,12 @@
 [
     {
+        "date": "2026-12-06",
+        "title": "UPDATE: Fedora 45 Upgrade Complete",
+        "heading": "tilde.club is now running Fedora 45",
+        "content": "Hey everyone! Today's upgrades from Fedora 43 to Fedora 44 and then to Fedora 45 have been completed. I also took the opportunity to fix a few issues with system logging and do some general maintenance. A number of packages have been updated, so please check that your scripts and any services you run are still working as expected. If you run into any issues, please let me know.",
+        "additional_content": "Thank you to everyone for your patience during the upgrades and reboots. I also want to thank all of our users, both new and old, for being part of tilde.club. It's the people and all the things you do here that keep this place going. Thanks for being a part of it! ~deepend"
+    },
+    {
         "date": "2026-03-21",
         "title": "UPDATE: Fedora 43 Upgrade Complete",
         "heading": "tilde.club is now running Fedora 43",
